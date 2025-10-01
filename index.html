@@ -1,0 +1,219 @@
+<!--
+Unofficial student page. “International Space University” named here for study use only.
+Generated for Bianca, MSS 26, based in Strasbourg, France.
+To update: edit this HTML file directly and push to your GitHub Pages repo.
+-->
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Bianca – Space, travel and life" />
+  <meta name="author" content="Bianca" />
+  <meta property="og:title" content="Bianca – Space, travel and life" />
+  <meta property="og:description" content="Unofficial student site for Bianca at ISU." />
+  <meta property="og:type" content="website" />
+  <title>Bianca – Space, travel and life</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    :root {
+      --isu-blue: #0b3d91;
+      --isu-gold: #f0b429;
+      --isu-ink:  #0d1b2a;
+      --isu-sky:  #e6f1ff;
+      font-family: system-ui, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      padding-top: 4.5rem;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--isu-gold);
+      padding-left: 1rem;
+    }
+
+    .timeline-entry {
+      position: relative;
+      margin-bottom: 1.5rem;
+    }
+
+    .timeline-entry::before {
+      content: "";
+      position: absolute;
+      left: -10px;
+      top: 0;
+      width: 10px;
+      height: 10px;
+      background-color: var(--isu-gold);
+      border-radius: 50%;
+    }
+
+    .project-card {
+      background-color: var(--isu-ink);
+      color: #fff;
+    }
+
+    #edit-checklist ul {
+      columns: 2;
+    }
+  </style>
+</head>
+<body>
+<a href="#main" class="visually-hidden-focusable">Skip to content</a>
+
+<header>
+  <nav class="navbar navbar-expand-lg bg-body sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="#">Bianca</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="btn btn-outline-secondary ms-2" aria-label="Toggle theme">
+          <i class="bi bi-moon-fill"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="text-center py-5 bg-dark text-light">
+    <div class="container">
+      <h1>Bianca</h1>
+      <p class="lead">Space, travel and life</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#projects" class="btn btn-primary">Projects</a>
+        <a href="#cv" class="btn btn-outline-light">CV</a>
+        <a href="#contact" class="btn btn-warning">Contact</a>
+      </div>
+      <p class="mt-3 small">Unofficial student page. “International Space University” named here for study use only.</p>
+    </div>
+  </section>
+
+  <section id="about" class="py-5 bg-body">
+    <div class="container">
+      <h2>About</h2>
+      <p>I'm a student in the MSS 26 program at the International Space University in Strasbourg, France.</p>
+      <h5>Focus</h5>
+      <ul>
+        <li>Human Health and Performance</li>
+        <li>Microgravity</li>
+      </ul>
+      <h5>Tools</h5>
+      <ul>
+        <li>Python</li>
+        <li>MATLAB</li>
+        <li>Excel</li>
+        <li>Unity</li>
+        <li>Git</li>
+        <li>Tableau</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="py-5 bg-light">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card project-card p-3 h-100">
+            <h5>Project One</h5>
+            <p>A project about health in space environments.</p>
+            <ul>
+              <li>Tool: Python, Unity</li>
+              <li>Method: Simulation and data analysis</li>
+              <li>Outcome: Prototype for analog testing</li>
+            </ul>
+            <div class="d-flex gap-2">
+              <!-- Placeholder buttons, hidden if no links -->
+              <a href="#" class="btn btn-outline-light disabled">Demo</a>
+              <a href="#" class="btn btn-outline-warning disabled">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card project-card p-3 h-100">
+            <h5>Project Two</h5>
+            <p>Studied microgravity effects using available datasets.</p>
+            <ul>
+              <li>Tool: MATLAB, public datasets</li>
+              <li>Method: Statistical modeling</li>
+              <li>Outcome: Graphical insights</li>
+            </ul>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-outline-light disabled">Demo</a>
+              <a href="#" class="btn btn-outline-warning disabled">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card project-card p-3 h-100">
+            <h5>Project Three</h5>
+            <p>Explored VR training methods for astronauts.</p>
+            <ul>
+              <li>Tool: Unity, VR headset</li>
+              <li>Method: Interactive design</li>
+              <li>Outcome: Early-stage prototype</li>
+            </ul>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-outline-light disabled">Demo</a>
+              <a href="#" class="btn btn-outline-warning disabled">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="py-5 bg-body">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-entry">
+          <h5>Intern</h5>
+          <p class="mb-1"><strong>ESA Education Office</strong> — Jun–Aug 2023</p>
+          <p>Assisted in health-related experiments aboard parabolic flights.</p>
+        </div>
+        <div class="timeline-entry">
+          <h5>Research Assistant</h5>
+          <p class="mb-1"><strong>University Lab</strong> — Sep 2022–May 2023</p>
+          <p>Studied VR use in astronaut cognitive training protocols.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2>CV</h2>
+      <a id="cvBtn" href="cv.pdf" class="btn btn-primary d-none" target="_blank">Open CV</a>
+      <p id="cvNote">Add <code>cv.pdf</code> to the repo root to enable the CV button.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 bg-body">
+    <div class="container text-center">
+      <h2>Contact</h2>
+      <p>Email: <span id="email">bianca@example.com</span></p>
+      <div class
