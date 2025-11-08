@@ -38,6 +38,18 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
 
     body {
       padding-top: 4.5rem;
+      /* Full-page navy gradient: darker at the top, gradually lighter toward the bottom */
+      background: linear-gradient(180deg, #02142b 0%, #06305a 45%, #0b3d91 75%, #cfe6ff 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      /* Default text color tuned for dark-to-light gradient; sections can override as needed */
+      color: #ffffff;
+    }
+
+    /* Let the page-wide gradient show through every <section> by removing Bootstrap bg- classes on sections.
+       We keep cards and other elements' backgrounds intact to preserve contrast where necessary. */
+    section[class*="bg-"] {
+      background-color: transparent !important;
     }
 
     .timeline {
@@ -69,6 +81,24 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
     #edit-checklist ul {
       columns: 2;
     }
+
+    /* Navbar: solid navy banner and readable link colors */
+    .navbar {
+      background-color: #02142b !important;
+    }
+
+    .navbar .navbar-brand {
+      color: #ffffff !important;
+    }
+
+    .navbar .nav-link {
+      color: rgba(255,255,255,0.95) !important;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link:focus {
+      color: #cfe6ff !important;
+    }
   </style>
 </head>
 <body>
@@ -77,7 +107,7 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
 <header>
   <nav class="navbar navbar-expand-lg bg-body sticky-top border-bottom">
     <div class="container">
-      <a class="navbar-brand" href="#">Bianca</a>
+  <a class="navbar-brand" href="#" aria-label="Home"><span class="visually-hidden">Bianca</span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -86,12 +116,8 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-        <button id="themeToggle" class="btn btn-outline-secondary ms-2" aria-label="Toggle theme">
-          <i class="bi bi-moon-fill"></i>
-        </button>
       </div>
     </div>
   </nav>
@@ -103,9 +129,8 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
       <h1>Bianca</h1>
       <p class="lead">Space, travel and life</p>
       <div class="d-flex justify-content-center gap-3">
-        <a href="#projects" class="btn btn-primary">Projects</a>
-        <a href="#cv" class="btn btn-outline-light">CV</a>
-        <a href="#contact" class="btn btn-warning">Contact</a>
+  <a href="#projects" class="btn btn-primary">Projects</a>
+  <a href="#contact" class="btn btn-primary">Contact</a>
       </div>
       <p class="mt-3 small">Unofficial student page. “International Space University” named here for study use only.</p>
     </div>
@@ -120,15 +145,6 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
         <li>Human Health and Performance</li>
         <li>Microgravity</li>
       </ul>
-      <h5>Tools</h5>
-      <ul>
-        <li>Python</li>
-        <li>MATLAB</li>
-        <li>Excel</li>
-        <li>Unity</li>
-        <li>Git</li>
-        <li>Tableau</li>
-      </ul>
     </div>
   </section>
 
@@ -136,51 +152,9 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
     <div class="container">
       <h2>Projects</h2>
       <div class="row g-4">
-        <div class="col-md-4">
-          <div class="card project-card p-3 h-100">
-            <h5>Project One</h5>
-            <p>A project about health in space environments.</p>
-            <ul>
-              <li>Tool: Python, Unity</li>
-              <li>Method: Simulation and data analysis</li>
-              <li>Outcome: Prototype for analog testing</li>
-            </ul>
-            <div class="d-flex gap-2">
-              <!-- Placeholder buttons, hidden if no links -->
-              <a href="#" class="btn btn-outline-light disabled">Demo</a>
-              <a href="#" class="btn btn-outline-warning disabled">Code</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card project-card p-3 h-100">
-            <h5>Project Two</h5>
-            <p>Studied microgravity effects using available datasets.</p>
-            <ul>
-              <li>Tool: MATLAB, public datasets</li>
-              <li>Method: Statistical modeling</li>
-              <li>Outcome: Graphical insights</li>
-            </ul>
-            <div class="d-flex gap-2">
-              <a href="#" class="btn btn-outline-light disabled">Demo</a>
-              <a href="#" class="btn btn-outline-warning disabled">Code</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card project-card p-3 h-100">
-            <h5>Project Three</h5>
-            <p>Explored VR training methods for astronauts.</p>
-            <ul>
-              <li>Tool: Unity, VR headset</li>
-              <li>Method: Interactive design</li>
-              <li>Outcome: Early-stage prototype</li>
-            </ul>
-            <div class="d-flex gap-2">
-              <a href="#" class="btn btn-outline-light disabled">Demo</a>
-              <a href="#" class="btn btn-outline-warning disabled">Code</a>
-            </div>
-          </div>
+        <!-- Project cards removed -->
+        <div class="col-12 text-start text-muted">
+          <p class="mb-0">No projects listed.</p>
         </div>
       </div>
     </div>
@@ -204,16 +178,10 @@ To update: edit this HTML file directly and push to your GitHub Pages repo.
     </div>
   </section>
 
-  <section id="cv" class="py-5 bg-light">
-    <div class="container text-center">
-      <h2>CV</h2>
-      <a id="cvBtn" href="cv.pdf" class="btn btn-primary d-none" target="_blank">Open CV</a>
-      <p id="cvNote">Add <code>cv.pdf</code> to the repo root to enable the CV button.</p>
-    </div>
-  </section>
+  <!-- CV section removed -->
 
   <section id="contact" class="py-5 bg-body">
     <div class="container text-center">
       <h2>Contact</h2>
-      <p>Email: <span id="email">bianca@example.com</span></p>
+  <p>Email: <span id="email">bianca.steffen@community.isunet.edu</span></p>
       <div class
